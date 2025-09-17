@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UR Beauty — Mini Store</title>
+  <link rel="stylesheet" href="./define .css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">💄 UR Beauty</div>
+      <div class="tag">Beauty • Skin • Makeup</div>
+    </div>
+
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search products or brand..." />
+      <select id="brandFilter">
+        <option value="all">All Brands</option>
+      </select>
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+      </select>
+
+      <button id="cartBtn" class="cart-btn" aria-haspopup="dialog">
+        🛒 <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Welcome to UR Beauty</h1>
+      <p>Curated beauty picks from popular brands — lightweight, aesthetic and ready to ship.</p>
+      <button id="shopAll">Shop Now</button>
+    </section>
+
+    <section class="products-section">
+      <div id="productsGrid" class="products-grid"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div>© <span id="year"></span> UR Beauty — Built by Shanmukha</div>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="cart-modal" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-label="Shopping cart">
+      <header>
+        <h2>Your Cart</h2>
+        <button id="closeCart" class="close">✕</button>
+      </header>
+
+      <div class="cart-body" id="cartItems">
+        <!-- items injected here -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="promo">
+          <input id="promoInput" placeholder="Promo code (e.g. BEAUTY10)" />
+          <button id="applyPromo">Apply</button>
+          <div id="promoMsg" class="promo-msg"></div>
+        </div>
+
+        <div class="totals">
+          <div>Subtotal: <strong>₹<span id="subtotal">0.00</span></strong></div>
+          <div>Discount: <strong>₹<span id="discountAmount">0.00</span></strong></div>
+          <div>Tax (18%): <strong>₹<span id="tax">0.00</span></strong></div>
+          <div class="grand">Grand Total: <strong>₹<span id="grandTotal">0.00</span></strong></div>
+        </div>
+
+        <div class="checkout-row">
+          <button id="clearCart" class="secondary">Clear</button>
+          <button id="checkout" class="primary">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./define.js"></script>
+</body>
+</html>
